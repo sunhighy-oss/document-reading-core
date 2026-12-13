@@ -1,0 +1,18 @@
+{
+  "source_project": "phone-assistant local author workspace",
+  "export_version": "v0.1.0",
+  "files": [
+    {
+      "source": "assistant/reading.py",
+      "exported_as": "document_reading/reading.py",
+      "source_sha256": "caf1a35be1c570cefbea86c4c84d97021a664e864237864418ded6761d7f78e5"
+    },
+    {
+      "source": "tests/test_reading.py",
+      "exported_as": "tests/test_reading.py",
+      "source_sha256": "a8e05390aaaaf2fec04470f0c47e166a5c3ea0c7001f3071a56bc74b22d82437"
+    }
+  ],
+  "adaptations": "CLI, documentation, tests and public defaults added in exported copy only; original project unchanged",
+  "third_party_code_vendored": false
+}
