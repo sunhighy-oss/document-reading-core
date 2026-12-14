@@ -4,12 +4,12 @@
   "owner": "sunhighy-oss",
   "repository_name": "document-reading-core",
   "planned_url": "https://github.com/sunhighy-oss/document-reading-core",
-  "public_url": null,
-  "published": false,
+  "public_url": "https://github.com/sunhighy-oss/document-reading-core",
+  "published": true,
   "scope": "TXT/PDF/EPUB/DOC/DOCX提取、原文切段与持久化阅读进度；独立组件不附Android语音播放器。",
   "license": "Apache-2.0 for project code; external components retain their licenses",
   "validation": "passed_with_explicit_limits",
-  "github_actions": "not_run",
+  "github_actions": "not_verified",
   "device_validation": "not_performed_for_this_export",
   "original_app_modified": false,
   "local_tests": {
@@ -20,5 +20,8 @@
     "errors": 0
   },
   "android_sdk_build": "not_applicable",
-  "android_lint": "not_applicable"
+  "android_lint": "not_applicable",
+  "release_url": "https://github.com/sunhighy-oss/document-reading-core/releases/tag/v0.1.0",
+  "published_tag": "v0.1.0",
+  "tag_commit": "269a1cd5b6a768254a24c9021f2df8fed8d548db"
 }
